@@ -1,0 +1,20 @@
+LA1B NOTES — My development environment
+Name / class: Nurin Awlya Sofea / Dit2h
+
+1. Software and its purpose
+VS Code                 : A code editor used to write, edit, and manage HTML/CSS project files as well as Git changes.
+Live Server (extension) : Runs the web page on a local server and automatically reloads the page when files are saved.
+Browser + DevTools      : Displays the web page and lets you inspect page source , network requests , and blocked requests.
+Bootstrap CSS + JS      : Provides ready-made styling or layout components such as buttons, tables, and lists along with interactive behavior.
+Bootstrap Icons         : Provides icon fonts or classes to display icons on the page.
+
+2. Double-click vs Live Server
+Double-click address    : file:///
+Live Server address     : http://127.0.0.1:5500/index.html
+Reloads by itself       : No for double-click, Yes for Live Server
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : Plain and unstyled without Bootstrap CSS styling when the CDN request was blocked.
+Local css/bootstrap.min.css, my page looked   : Styled with Bootstrap as normal because the CSS file was loaded locally from css/bootstrap.min.css, even when offline.
+One good point of a CDN                       : Easy to link without copying files into your project folder and can benefit from CDN caching or delivery.
+One good point of a local copy                : Still works without an internet connection and does not depend on external CDN availability.
