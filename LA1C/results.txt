@@ -1,0 +1,25 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: Nurin Awlya Sofea Binti Norhisham / DIT2H
+
+Part     | What changed with Bootstrap                                           | Classes that did it
+Buttons  |Added consistent size, spacing, and accessible-looking states          | btn, btn-primary, btn-secondary
+Card     |Added a bordered, rounded container with separate padded sections      | card, card-body, card-header
+Table    |Added borders, alternating rows, hover feedback, and mobile scrolling  | table, table-striped, table-bordered, table-hover, table-responsive
+Grid     |Arranged content into predictable responsive columns                   | container, row, col-12, col-md-6
+Navbar   |Added a structured, collapsible, responsive navigation bar             | navbar, navbar-expand-lg, navbar-brand, nav-link
+Alert    |Added a colored, padded feedback banner                                | alert, alert-info
+Modal    |Added a styled popup dialog and backdrop                               | modal, modal-dialog, modal-content, modal-header
+
+At phone width (375 px):
+- Plain blocks     :Typically stack vertically and use the browser's default widths and appearance
+- Bootstrap blocks :Remain usable and readable, with responsive columns stacking and content gaining padding and max-width constraints
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+- Navbar mobile toggler and Modal open/close behavior.
+
+Which classes made the biggest difference, and why?
+- container, row, and col-md-* made the biggest layout difference because they created consistent responsive spacing and rearranged content at different screen widths. btn, card, and table utilities also had a large visual impact because they immediately standardized common components.
+
+
+One situation where Bootstrap might not be the best choice:
+- A highly customized or unique interface where the extra framework styles and generated markup would conflict with a bespoke design system or add unnecessary CSS weight.
